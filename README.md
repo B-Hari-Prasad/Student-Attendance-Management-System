@@ -203,11 +203,4 @@ After studying and implementing this project, learners will be able to:
 
 ## Author
 
-**Your Name**
-
-- Roll No: ________
-- GitHub: https://github.com/your-username
-
-## License
-
-This project is available for educational and learning purposes.
+**B Hari Prasad**
